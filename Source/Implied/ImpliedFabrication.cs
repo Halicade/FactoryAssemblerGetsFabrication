@@ -9,13 +9,16 @@ namespace MassProductionExpansion.Implied;
 public class ImpliedFabrication
 {
     public static IEnumerable<PipeSystem.ProcessDef> AssemblerT2GetsFabricationBench(bool hotReload = false) {
-        List<ThingDef> fabricationBenchRecipes = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            (x.costStuffCount != 0 || x.costList != null)
-            //Exclude recipes that have gravlite panels. Could probably have made this a reference to the exact def but oh well
-            && !x.defName.Contains("Gravlite")
-            && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf
-                .FabricationBench) == true &&
-            !x.defName.Contains("Shell")).ToList();
+        List<ThingDef> fabricationBenchRecipes =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                (x.costStuffCount != 0 || x.costList != null)
+                //Exclude recipes that have gravlite panels. Could probably have made this a reference to the exact def but oh well
+                && !x.defName.Contains("Gravlite")
+                && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf
+                    .FabricationBench) == true &&
+                !x.defName.Contains("Shell"))
+        ];
         int assemblerCount = MPEDefOf.MPE_HiTechAutomatedAssembler
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()
             .processes.Count;

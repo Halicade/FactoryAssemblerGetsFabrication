@@ -12,6 +12,21 @@ public static class GenerateImpliedDefs_PreResolve
     [HarmonyPriority(Priority.Low)]
     [HarmonyPrefix]
     public static void FactoryStuffToAssemblerPreFix(bool hotReload = false) {
+        // T1 buildings
+        
+        foreach (var item in ImpliedT1WoodFurniture.ImpliedT1WoodFurnitureProcess(hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
+        
+        foreach (var item in ImpliedT1TextileFurniture.ImpliedT1TextileFurnitureProcess(hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
+        
+        // T2 building
+        foreach (var item in ImpliedT2Furniture.ImpliedT2SteelFurnitureProcess(hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
+
         // T2 Upgrades
 
         foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPE_T2Smelt", 0.5f,
@@ -56,7 +71,7 @@ public static class GenerateImpliedDefs_PreResolve
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        if (!global::MassProductionExpansion.MassProductionExpansion.CEActive) {
+        if (!MassProductionExpansion.CEActive) {
             foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPE_T2Ammunition_", 0.5f,
                          FactoryDefOf.VFEFactory_AutomatedAmmunitionPress,
                          MPEDefOf.MPE_HiTechAutomatedAmmunitionPress, hotReload)) {
@@ -82,7 +97,7 @@ public static class GenerateImpliedDefs_PreResolve
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        if (global::MassProductionExpansion.MassProductionExpansion.VECookingActive) {
+        if (MassProductionExpansion.VECookingActive) {
             foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPE_T2Cannery_", 0.5f,
                          FactoryDefOf.VFEFactory_AutomatedCannery,
                          MPEDefOf.MPE_HiTechAutomatedCannery, hotReload)) {
@@ -147,10 +162,6 @@ public static class GenerateImpliedDefs_PreResolve
     }
     */
 
-        if (!MassProductionExpansion.UltratechActive) {
-            return;
-        }
-
         // T3 upgrades
         foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
                      MPEDefOf.MPE_HiTechAutomatedDrillPlatform,
@@ -200,8 +211,12 @@ public static class GenerateImpliedDefs_PreResolve
                      MPEDefOf.MPE_SmartNeutroamineSynthesizer, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
+        
+        foreach (var item in ImpliedT3Furniture.ImpliedT3PlasteelFurnitureProcess(hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
 
-        if (!global::MassProductionExpansion.MassProductionExpansion.CEActive) {
+        if (!MassProductionExpansion.CEActive) {
             foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
                          MPEDefOf.MPE_HiTechAutomatedAmmunitionPress,
                          MPEDefOf.MPE_SmartAutomatedAmmunitionPress, hotReload)) {

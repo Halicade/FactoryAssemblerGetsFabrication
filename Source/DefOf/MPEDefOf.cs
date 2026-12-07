@@ -11,9 +11,13 @@ public class MPEDefOf
     public static ThingDef FueledSmithy;
     public static ThingDef DrugLab;
     public static ThingDef MPE_MechUplink;
+    public static ThingDef TableSculpting;
 
     [MayRequire("ceteam.combatextended")]
     public static StuffCategoryDef Steeled;
+    
+    // T1
+    public static ThingDef MPE_FurnitureAssembler;
     
     // T2
     public static ThingDef MPE_HiTechAutomatedDrillPlatform;
@@ -31,43 +35,32 @@ public class MPEDefOf
     public static ThingDef MPE_HiTechMedicineGranulator;
     public static ThingDef MPE_HiTechAutomatedMachiningBay;
     public static ThingDef MPE_HiTechAutomatedCrematorium;
+
+    public static ThingDef MPE_HiTechFurnitureAssembler;
     
     [MayRequire("VanillaExpanded.VCookE")]
     public static ThingDef MPE_HiTechAutomatedCannery;
     
     // T3
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
+    
     public static ThingDef MPE_SmartAutomatedDrillPlatform;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedSmelter;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedBiofuelRefinery;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedMasonrySaw;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedMincer;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartConveyorOven;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedAssembler;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartNeutroamineSynthesizer;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedAmmunitionPress;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutoloom;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedAlloyForge;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedDistillery;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartMedicineGranulator;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedMachiningBay;
-    [MayRequire("OskarPotocki.VFE.Ultratech")]
     public static ThingDef MPE_SmartAutomatedCrematorium;
-    [MayRequire("VanillaExpanded.VCookE,OskarPotocki.VFE.Ultratech")]
+    [MayRequire("VanillaExpanded.VCookE")]
     public static ThingDef MPE_SmartAutomatedCannery;
+    public static ThingDef MPE_SmartFurnitureAssembler;
 
     [MayRequireOdyssey] 
     public static ThingDef MPE_GravtechAssembler;
@@ -77,6 +70,7 @@ public class MPEDefOf
     public static ProcessorTemplateDef MPE_Medicine_;
     public static ProcessorTemplateDef MPE_Smelter_;
     public static ProcessorTemplateDef MPE_Machining_;
+    public static ProcessorTemplateDef MPE_Furniture_;
     [MayRequireOdyssey]
     public static ProcessorTemplateDef MPE_Grav_;
 

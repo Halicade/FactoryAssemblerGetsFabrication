@@ -23,10 +23,6 @@ public static class AmmoInjector
                      MPEDefOf.MPE_HiTechAutomatedAmmunitionPress)) {
             DefGenerator.AddImpliedDef(item);
         }
-
-        if (!MassProductionExpansion.UltratechActive) {
-            return;
-        }
         
         foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
                      MPEDefOf.MPE_HiTechAutomatedAmmunitionPress,
