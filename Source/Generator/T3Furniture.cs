@@ -7,7 +7,7 @@ namespace MassProductionExpansion.Generator;
 
 public class T3Furniture
 {
-       public static ProcessDef ProcessFromFurniturePlasteelRecipe(string prefix, int tickMultiplier, ProcessorTemplateDef tp,
+       public static ProcessDef ProcessFromFurniturePlasteelRecipe(string prefix, float tickMultiplier, ProcessorTemplateDef tp,
         ThingDef def, int index, ThingDef defGettingRecipes, bool hotReload = false) {
         string defName = prefix + def.defName;
         ProcessDef processDef = (hotReload

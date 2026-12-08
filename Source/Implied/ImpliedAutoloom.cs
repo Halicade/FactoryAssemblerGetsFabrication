@@ -11,11 +11,14 @@ namespace MassProductionExpansion.Implied;
 public class ImpliedAutoloom
 {
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedAutoloomProcesses(bool hotReload = false) {
-        List<ThingDef> tailoringBenchRecipes = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            //Opposite of VE factorys stuff. We want recipes that have no costStuffCount and do have a costList
-            x.costStuffCount == 0 &&
-            x.costList != null &&
-            x.recipeMaker?.recipeUsers?.Contains(InternalDefOf.HandTailoringBench) == true).ToList();
+        List<ThingDef> tailoringBenchRecipes =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                //Opposite of VE factorys stuff. We want recipes that have no costStuffCount and do have a costList
+                x.costStuffCount == 0 &&
+                x.costList != null &&
+                x.recipeMaker?.recipeUsers?.Contains(InternalDefOf.HandTailoringBench) == true)
+        ];
 
         int autoLoomCount = InternalDefOf.VFEFactory_Autoloom
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()

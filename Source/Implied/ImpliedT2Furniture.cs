@@ -27,7 +27,7 @@ public class ImpliedT2Furniture
         foreach (ThingDef def in furnitureT1Wood) {
             Log.Message("Going to make furniture " + def);
             yield return Generator.T2Furniture.ProcessFromFurnitureSteelRecipe("MPE_FurnSteelT2_",
-                4,
+                2,
                 MPEDefOf.MPE_Furniture_, def, ++assemblerCount,
                 MPEDefOf.MPE_HiTechFurnitureAssembler,
                 hotReload);

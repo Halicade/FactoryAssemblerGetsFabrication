@@ -24,7 +24,7 @@ public static class AmmoInjector
             DefGenerator.AddImpliedDef(item);
         }
         
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedAmmunitionPress,
                      MPEDefOf.MPE_SmartAutomatedAmmunitionPress)) {
             DefGenerator.AddImpliedDef(item);

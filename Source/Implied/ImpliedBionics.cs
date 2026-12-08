@@ -9,10 +9,13 @@ namespace MassProductionExpansion.Implied;
 public class ImpliedBionics
 {
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedFSFBionicProcesses(bool hotReload = false) {
-        List<ThingDef> FSFBionicRecipes = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            (x.costStuffCount != 0 || x.costList != null)
-            && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.FSFBionicsTable) == true &&
-            !x.defName.Contains("Shell")).ToList();
+        List<ThingDef> FSFBionicRecipes =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                (x.costStuffCount != 0 || x.costList != null)
+                && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.FSFBionicsTable) == true &&
+                !x.defName.Contains("Shell"))
+        ];
 
         int fabricatorCount = MPEDefOf.MPE_HiTechAutomatedAssembler
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()

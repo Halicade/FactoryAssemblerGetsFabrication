@@ -9,10 +9,13 @@ namespace MassProductionExpansion.Implied;
 public class ImpliedVehicles
 {
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedGarageProcesses(bool hotReload = false) {
-        List<ThingDef> garageBenchRecipes = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            (x.costStuffCount != 0 || x.costList != null)
-            && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.VVE_GarageBench) == true &&
-            !x.defName.Contains("Shell")).ToList();
+        List<ThingDef> garageBenchRecipes =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                (x.costStuffCount != 0 || x.costList != null)
+                && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.VVE_GarageBench) == true &&
+                !x.defName.Contains("Shell"))
+        ];
 
         int assemblerCount = MPEDefOf.MPE_HiTechAutomatedAssembler
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()

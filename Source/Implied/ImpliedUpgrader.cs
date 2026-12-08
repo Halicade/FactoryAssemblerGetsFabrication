@@ -40,7 +40,10 @@ public class ImpliedUpgrader
             defBeingUpgraded.GetCompProperties<CompProperties_AdvancedResourceProcessor>();
         bool haveProcesses = processComp?.processes.NullOrEmpty() == false;
         if (haveProcesses) {
-            List<ProcessDef> upgradeableRecipes = processComp.processes.ToList();
+            List<ProcessDef> upgradeableRecipes =
+            [
+                .. processComp.processes
+            ];
 
             foreach (ProcessDef recipe in upgradeableRecipes) {
                 yield return UpgradeGenerator.UpgradeTier(prefix: prefix, tickMultiplier: tickMultiplier,
@@ -64,7 +67,10 @@ public class ImpliedUpgrader
             defBeingUpgraded.GetCompProperties<CompProperties_AdvancedResourceProcessor>();
         bool haveProcesses = processComp?.processes.NullOrEmpty() == false;
         if (haveProcesses) {
-            List<ProcessDef> upgradeableRecipes = processComp.processes.ToList();
+            List<ProcessDef> upgradeableRecipes =
+            [
+                .. processComp.processes
+            ];
 
             foreach (ProcessDef recipe in upgradeableRecipes) {
                 yield return UpgradeGenerator.TransferTier(prefix: prefix, tickMultiplier: tickMultiplier,

@@ -10,11 +10,14 @@ public class ImpliedStone
 {
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedStoneProcesses(bool hotReload = false) {
         // Want to get all natural rocks. Threw some extra logic here just in case
-        List<ThingDef> thingsThatDropRocks = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            x.IsNonResourceNaturalRock &&
-            x.building?.mineableThing?.deepCommonality == 0 &&
-            x.building.mineableDropChance > 0
-        ).ToList();
+        List<ThingDef> thingsThatDropRocks =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                x.IsNonResourceNaturalRock &&
+                x.building?.mineableThing?.deepCommonality == 0 &&
+                x.building.mineableDropChance > 0
+            )
+        ];
 
         int assemblerCount = MPEDefOf.MPE_HiTechAutomatedDrillPlatform
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()

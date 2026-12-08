@@ -12,10 +12,13 @@ public class ImpliedMedicine
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedMedicineProcesses(bool hotReload = false) {
         
         
-        List<ThingDef> medicines = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            (x.costStuffCount != 0 || x.costList != null)
-            && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.DrugLab) == true
-        ).ToList();
+        List<ThingDef> medicines =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                (x.costStuffCount != 0 || x.costList != null)
+                && x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.DrugLab) == true
+            )
+        ];
         int granulatorCount = FactoryDefOf.VFEFactory_MedicineGranulator
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()
             .processes.Count;

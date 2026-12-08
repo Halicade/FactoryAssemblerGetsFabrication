@@ -10,19 +10,25 @@ namespace MassProductionExpansion.Implied;
 public class ImpliedSmelter
 {
     public static IEnumerable<PipeSystem.ProcessDef> ImpliedSmelterProcess(bool hotReload = false) {
-        List<ThingDef> smithyRecipes = DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
-            !x.Minifiable &&
-            x.costStuffCount != 0 && (x.stuffCategories.NullOrEmpty() ||
-                                      x.stuffCategories.Contains(StuffCategoryDefOf.Metallic))
-            && (x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.ElectricSmithy) == true ||
-                x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.FueledSmithy) == true)
-        ).ToList();
+        List<ThingDef> smithyRecipes =
+        [
+            .. DefDatabase<ThingDef>.AllDefsListForReading.Where(x =>
+                !x.Minifiable &&
+                x.costStuffCount != 0 && (x.stuffCategories.NullOrEmpty() ||
+                                          x.stuffCategories.Contains(StuffCategoryDefOf.Metallic))
+                && (x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.ElectricSmithy) == true ||
+                    x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.FueledSmithy) == true)
+            )
+        ];
 
-        List<ThingDef> recipesForSmelter = smithyRecipes.Where(x =>
-            x.costList?.NullOrEmpty() == true
-            && x.costList?.ContainsAny(costList => costList.thingDef == ThingDefOf.WoodLog) != true
-            || x.stuffCategories?.Contains(StuffCategoryDefOf.Metallic) == true
-        ).ToList();
+        List<ThingDef> recipesForSmelter =
+        [
+            .. smithyRecipes.Where(x =>
+                x.costList?.NullOrEmpty() == true
+                && x.costList?.ContainsAny(costList => costList.thingDef == ThingDefOf.WoodLog) != true
+                || x.stuffCategories?.Contains(StuffCategoryDefOf.Metallic) == true
+            )
+        ];
 
 
         int smelterCount = MPEDefOf.MPE_HiTechAutomatedSmelter
@@ -37,9 +43,12 @@ public class ImpliedSmelter
                 hotReload);
         }
 
-        List<ThingDef> recipesForAssmebler = smithyRecipes.Where(x =>
-            x.costList?.Count <= 4
-            && x.costList?.ContainsAny(costList => costList.thingDef == ThingDefOf.WoodLog) == true).ToList();
+        List<ThingDef> recipesForAssmebler =
+        [
+            .. smithyRecipes.Where(x =>
+                x.costList?.Count <= 4
+                && x.costList?.ContainsAny(costList => costList.thingDef == ThingDefOf.WoodLog) == true)
+        ];
 
 
         int machiningBayCount = MPEDefOf.MPE_HiTechAutomatedMachiningBay

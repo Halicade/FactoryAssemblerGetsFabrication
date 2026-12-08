@@ -13,15 +13,15 @@ public static class GenerateImpliedDefs_PreResolve
     [HarmonyPrefix]
     public static void FactoryStuffToAssemblerPreFix(bool hotReload = false) {
         // T1 buildings
-        
+
         foreach (var item in ImpliedT1WoodFurniture.ImpliedT1WoodFurnitureProcess(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
-        
+
         foreach (var item in ImpliedT1TextileFurniture.ImpliedT1TextileFurnitureProcess(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
-        
+
         // T2 building
         foreach (var item in ImpliedT2Furniture.ImpliedT2SteelFurnitureProcess(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
@@ -163,105 +163,105 @@ public static class GenerateImpliedDefs_PreResolve
     */
 
         // T3 upgrades
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedDrillPlatform,
                      MPEDefOf.MPE_SmartAutomatedDrillPlatform, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedSmelter,
                      MPEDefOf.MPE_SmartAutomatedSmelter, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedBiofuelRefinery,
                      MPEDefOf.MPE_SmartAutomatedBiofuelRefinery, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedMasonrySaw,
                      MPEDefOf.MPE_SmartAutomatedMasonrySaw, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedMincer,
                      MPEDefOf.MPE_SmartAutomatedMincer, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechConveyorOven,
                      MPEDefOf.MPE_SmartConveyorOven, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedAssembler,
                      MPEDefOf.MPE_SmartAutomatedAssembler, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechNeutroamineSynthesizer,
                      MPEDefOf.MPE_SmartNeutroamineSynthesizer, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
-        
+
         foreach (var item in ImpliedT3Furniture.ImpliedT3PlasteelFurnitureProcess(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
         if (!MassProductionExpansion.CEActive) {
-            foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+            foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                          MPEDefOf.MPE_HiTechAutomatedAmmunitionPress,
                          MPEDefOf.MPE_SmartAutomatedAmmunitionPress, hotReload)) {
                 DefGenerator.AddImpliedDef(item, hotReload);
             }
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutoloom,
                      MPEDefOf.MPE_SmartAutoloom, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedAlloyForge,
                      MPEDefOf.MPE_SmartAutomatedAlloyForge, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedDistillery,
                      MPEDefOf.MPE_SmartAutomatedDistillery, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechMedicineGranulator,
                      MPEDefOf.MPE_SmartMedicineGranulator, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedMachiningBay,
                      MPEDefOf.MPE_SmartAutomatedMachiningBay, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
-        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                      MPEDefOf.MPE_HiTechAutomatedCrematorium,
                      MPEDefOf.MPE_SmartAutomatedCrematorium, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
         if (MassProductionExpansion.VECookingActive) {
-            foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", 0.5f,
+            foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPET3_", MassProductionExpansion.Tier3Multiplier,
                          MPEDefOf.MPE_HiTechAutomatedCannery,
                          MPEDefOf.MPE_SmartAutomatedCannery, hotReload)) {
                 DefGenerator.AddImpliedDef(item, hotReload);
@@ -269,6 +269,7 @@ public static class GenerateImpliedDefs_PreResolve
         }
 
         if (ModsConfig.OdysseyActive) {
+            //TODO should these be like this? Or am I able to just take the recipes from one machine and copy it wholesale?
             foreach (var item in ImpliedUpgrader.ImpliedTransferProcess("MPET3G_", 1f,
                          MPEDefOf.MPE_SmartAutomatedMachiningBay,
                          MPEDefOf.MPE_GravtechAssembler, MPEDefOf.MPE_Grav_, hotReload)) {

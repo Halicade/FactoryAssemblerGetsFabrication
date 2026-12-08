@@ -24,10 +24,12 @@ public class ImpliedT3Furniture
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()
             .processes.Count;
         Log.Warning("Starting making T3 furniture");
+        float speedMultiplier = MassProductionExpansion.UltratechActive ? 1 : 1 / 6f;
+        
         foreach (ThingDef def in furnitureT1Wood) {
             Log.Message("Going to make furniture " + def);
             yield return Generator.T3Furniture.ProcessFromFurniturePlasteelRecipe("MPE_FurnPlasteelT3_",
-                4,
+                speedMultiplier,
                 MPEDefOf.MPE_Furniture_, def, ++assemblerCount,
                 MPEDefOf.MPE_SmartFurnitureAssembler,
                 hotReload);

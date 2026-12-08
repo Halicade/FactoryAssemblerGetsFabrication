@@ -11,6 +11,7 @@ public class MassProductionExpansion : Mod
     public MassProductionExpansion(ModContentPack content) : base(content) {
         Harmony harmony = new Harmony("Hali.MassProductionExpansion");
         UltratechActive = ModLister.AnyModActiveNoSuffix(["OskarPotocki.VFE.Ultratech"]);
+        Tier3Multiplier = UltratechActive ? 0.5f : 0.5f / 6;
         ChemfuelExpandedActive = ModLister.AnyModActiveNoSuffix(["vanillaexpanded.vchemfuele"]);
         VECookingActive = ModLister.AnyModActiveNoSuffix(["VanillaExpanded.VCookE"]);
         CEActive = ModLister.AnyModActiveNoSuffix(["ceteam.combatextended"]);
@@ -53,6 +54,7 @@ public class MassProductionExpansion : Mod
     }
 
     public static bool UltratechActive;
+    public static float Tier3Multiplier;
     public static bool ChemfuelExpandedActive;
     public static bool VECookingActive;
     public static bool CEActive;
