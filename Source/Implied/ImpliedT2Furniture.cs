@@ -16,16 +16,20 @@ public class ImpliedT2Furniture
                 x.stuffCategories?.Contains(StuffCategoryDefOf.Metallic) == true &&
                 x.building != null &&
                 x.Minifiable &&
+                x.designationCategory != null &&
                 x.canGenerateDefaultDesignator &&
-                x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.TableSculpting) != true )
+                x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.TableSculpting) != true &&
+                x.costList?.All(cost =>
+                    cost.thingDef == ThingDefOf.WoodLog || 
+                    cost.thingDef == ThingDefOf.Steel || 
+                    cost.thingDef==ThingDefOf.ComponentIndustrial ||
+                    cost.thingDef.thingCategories?.Contains(ThingCategoryDefOf.Textiles) == true) != false)
         ];
 
         int assemblerCount = MPEDefOf.MPE_HiTechFurnitureAssembler
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()
             .processes.Count;
-        Log.Warning("Starting making T2 furniture");
         foreach (ThingDef def in furnitureT1Wood) {
-            Log.Message("Going to make furniture " + def);
             yield return Generator.T2Furniture.ProcessFromFurnitureSteelRecipe("MPE_FurnSteelT2_",
                 2,
                 MPEDefOf.MPE_Furniture_, def, ++assemblerCount,

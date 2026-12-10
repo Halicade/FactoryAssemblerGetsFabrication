@@ -1,13 +1,14 @@
 using System;
 using HarmonyLib;
 using MassProductionExpansion.Defs;
+using MassProductionExpansion.ModExtension;
 using PipeSystem;
 using RimWorld;
 using Verse;
 
 namespace MassProductionExpansion.Patches;
 
-[HarmonyPatch(typeof(Process), nameof(Process.HandleIngredientsAndQuality))]
+[HarmonyPatch(typeof(Process), "ApplyIngredientsAndQuality")]
 public static class HandleIngredientsAndQuality
 {
     [HarmonyPostfix]
@@ -16,39 +17,11 @@ public static class HandleIngredientsAndQuality
         if (itemQuality == null) {
             return;
         }
-
-        CompAffectedByFacilities linkables =
-            __instance.advancedProcessor.parent.TryGetComp<CompAffectedByFacilities>();
-
-        if (linkables == null) {
+        // Can this be null? I have no idea. But the thing is long enough I'm not taking a chance
+        var qualityChanger = __instance?.advancedProcessor?.parent?.def?.GetModExtension<QualityChanger>();
+        if (qualityChanger == null) {
             return;
         }
-
-        bool itemCanBeUpgraded = false;
-        foreach (var linkedThings in linkables.LinkedFacilitiesListForReading) {
-            if (linkedThings.def == MPEDefOf.MPE_MechUplink) {
-                itemCanBeUpgraded = true;
-                break;
-            }
-        }
-
-        if (!itemCanBeUpgraded) {
-            return;
-        }
-
-        if (!outThing.TryGetQuality(out QualityCategory qualityCategory)) {
-            return;
-        }
-
-        int currentQuality = (int)qualityCategory;
-        if (Rand.Bool) {
-            currentQuality++;
-            if (Rand.Bool) {
-                currentQuality++;
-            }
-        }
-
-        currentQuality = Math.Min(currentQuality, 6);
-        itemQuality.SetQuality((QualityCategory)currentQuality, null);
+        itemQuality.SetQuality(qualityChanger.qualityCategory, null);
     }
 }

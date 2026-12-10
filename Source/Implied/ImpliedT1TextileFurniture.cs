@@ -16,19 +16,18 @@ public class ImpliedT1TextileFurniture
                 x.stuffCategories?.Any(catDef => catDef == StuffCategoryDefOf.Fabric || catDef == StuffCategoryDefOf.Leathery) == true &&
                 x.building != null &&
                 x.Minifiable &&
+                x.designationCategory != null &&
                 x.canGenerateDefaultDesignator &&
                 x.recipeMaker?.recipeUsers?.Contains(MPEDefOf.TableSculpting) != true &&
-                x.costList?.Any(costList => costList.thingDef == ThingDefOf.ComponentIndustrial ||
-                                            costList.thingDef == ThingDefOf.ComponentSpacer ||
-                                            costList.thingDef == ThingDefOf.Steel) != true)
+                x.costList?.All(cost =>
+                    cost.thingDef == ThingDefOf.WoodLog ||
+                    cost.thingDef.thingCategories?.Contains(ThingCategoryDefOf.Textiles) == true) != false)
         ];
 
         int assemblerCount = MPEDefOf.MPE_FurnitureAssembler
             .GetCompProperties<CompProperties_AdvancedResourceProcessor>()
             .processes.Count;
-        Log.Warning("Starting making T1 furniture");
         foreach (ThingDef def in furnitureT1Wood) {
-            Log.Message("Going to make furniture " + def);
             yield return Generator.Furniture.ProcessFromFurnitureFabricRecipe("MPE_FurnFabricT1_",
                 4,
                 MPEDefOf.MPE_Furniture_, def, ++assemblerCount,

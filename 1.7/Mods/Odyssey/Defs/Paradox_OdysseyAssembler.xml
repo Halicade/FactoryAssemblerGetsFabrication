@@ -97,11 +97,15 @@
             </li>
             <li Class="CompProperties_AffectedByFacilities">
                 <linkableFacilities>
-                    <li>MPE_MechUplink</li>
                 </linkableFacilities>
             </li>
         </comps>
         <minifiedDef>MinifiedThing</minifiedDef>
+        <modExtensions>
+            <li Class="MassProductionExpansion.ModExtension.QualityChanger">
+                <qualityCategory>Good</qualityCategory>
+            </li>
+        </modExtensions>
     </ThingDef>
 
 </Defs>

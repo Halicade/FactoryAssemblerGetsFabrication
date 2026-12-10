@@ -10,7 +10,6 @@ public class MPEDefOf
     public static ThingDef ElectricSmithy;
     public static ThingDef FueledSmithy;
     public static ThingDef DrugLab;
-    public static ThingDef MPE_MechUplink;
     public static ThingDef TableSculpting;
 
     [MayRequire("ceteam.combatextended")]
@@ -18,6 +17,7 @@ public class MPEDefOf
     
     // T1
     public static ThingDef MPE_FurnitureAssembler;
+    public static ThingDef MPE_WeaponSmith;
     
     // T2
     public static ThingDef MPE_HiTechAutomatedDrillPlatform;
@@ -71,6 +71,7 @@ public class MPEDefOf
     public static ProcessorTemplateDef MPE_Smelter_;
     public static ProcessorTemplateDef MPE_Machining_;
     public static ProcessorTemplateDef MPE_Furniture_;
+    public static ProcessorTemplateDef MPE_WSmith_;
     [MayRequireOdyssey]
     public static ProcessorTemplateDef MPE_Grav_;
 

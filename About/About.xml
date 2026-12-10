@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <ModMetaData>
-    <name>Mass production expansion</name>
-    <author>Halicade</author>
+    <name>Mass Production Expansion</name>
+    <authors>
+        <li>Paradox</li>
+        <li>Halicade</li>
+    </authors>
     <supportedVersions>
-        <li>1.6</li>
+        <li>1.7</li>
     </supportedVersions>
     <packageId>Hali.MassProductionExpansion</packageId>
     <description>My Rimworld Mod</description>

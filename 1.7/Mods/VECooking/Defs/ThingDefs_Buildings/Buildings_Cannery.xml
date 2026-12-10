@@ -197,7 +197,6 @@
 			</li>
 			<li Class="CompProperties_AffectedByFacilities">
 				<linkableFacilities>
-					<li>MPE_MechUplink</li>
 				</linkableFacilities>
 			</li>
 		</comps>

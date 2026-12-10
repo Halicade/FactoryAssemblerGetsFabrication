@@ -194,6 +194,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedBiofuelRefinery</defName>
@@ -297,6 +302,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedMasonrySaw</defName>
@@ -396,6 +406,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedMincer</defName>
@@ -494,6 +509,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechConveyorOven</defName>
@@ -609,6 +629,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedAssembler</defName>
@@ -706,6 +731,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechNeutroamineSynthesizer</defName>
@@ -807,6 +837,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedAmmunitionPress</defName>
@@ -907,6 +942,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutoloom</defName>
@@ -1007,6 +1047,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BuildingBase">
@@ -1108,6 +1153,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedDistillery</defName>
@@ -1198,6 +1248,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechMedicineGranulator</defName>
@@ -1298,6 +1353,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedMachiningBay</defName>
@@ -1398,6 +1458,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 	<ThingDef ParentName="BuildingBase">
 		<defName>MPE_HiTechAutomatedCrematorium</defName>
@@ -1496,6 +1561,11 @@
 
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BuildingBase">
@@ -1568,6 +1638,11 @@
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<disableImpassableShotOverConfigError>true</disableImpassableShotOverConfigError>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 	<ThingDef ParentName="BuildingBase">
@@ -1667,6 +1742,11 @@
 			</li>
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
+		<modExtensions>
+			<li Class="MassProductionExpansion.ModExtension.QualityChanger">
+				<qualityCategory>Good</qualityCategory>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 

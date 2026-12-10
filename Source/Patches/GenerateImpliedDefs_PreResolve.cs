@@ -11,14 +11,20 @@ public static class GenerateImpliedDefs_PreResolve
 {
     [HarmonyPriority(Priority.Low)]
     [HarmonyPrefix]
-    public static void FactoryStuffToAssemblerPreFix(bool hotReload = false) {
+    public static void ImpliedDefsPrefix(bool hotReload = false) {
         // T1 buildings
 
+        ImpliedTransfer.TransferToWeaponsmith(hotReload);
+            
         foreach (var item in ImpliedT1WoodFurniture.ImpliedT1WoodFurnitureProcess(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
         foreach (var item in ImpliedT1TextileFurniture.ImpliedT1TextileFurnitureProcess(hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
+
+        foreach (var item in ImpliedFabrication.WeaponsmithGetsFabricationBench(hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
 
