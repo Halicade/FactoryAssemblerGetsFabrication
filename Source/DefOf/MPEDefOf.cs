@@ -35,6 +35,7 @@ public class MPEDefOf
     public static ThingDef MPE_HiTechMedicineGranulator;
     public static ThingDef MPE_HiTechAutomatedMachiningBay;
     public static ThingDef MPE_HiTechAutomatedCrematorium;
+    public static ThingDef MPE_HiTechWeaponSmith;
 
     public static ThingDef MPE_HiTechFurnitureAssembler;
     
@@ -58,9 +59,10 @@ public class MPEDefOf
     public static ThingDef MPE_SmartMedicineGranulator;
     public static ThingDef MPE_SmartAutomatedMachiningBay;
     public static ThingDef MPE_SmartAutomatedCrematorium;
+    public static ThingDef MPE_SmartFurnitureAssembler;
+    public static ThingDef MPE_SmartWeaponSmith;
     [MayRequire("VanillaExpanded.VCookE")]
     public static ThingDef MPE_SmartAutomatedCannery;
-    public static ThingDef MPE_SmartFurnitureAssembler;
 
     [MayRequireOdyssey] 
     public static ThingDef MPE_GravtechAssembler;

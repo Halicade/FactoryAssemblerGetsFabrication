@@ -128,6 +128,12 @@ public static class GenerateImpliedDefs_PreResolve
                      MPEDefOf.MPE_HiTechAutomatedCrematorium, hotReload)) {
             DefGenerator.AddImpliedDef(item, hotReload);
         }
+        
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPE_T2Wsmith_", 0.5f,
+                     MPEDefOf.MPE_WeaponSmith,
+                     MPEDefOf.MPE_HiTechWeaponSmith, hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
+        }
 
         // Adding custom recipes
 
@@ -272,6 +278,12 @@ public static class GenerateImpliedDefs_PreResolve
                          MPEDefOf.MPE_SmartAutomatedCannery, hotReload)) {
                 DefGenerator.AddImpliedDef(item, hotReload);
             }
+        }
+        
+        foreach (var item in ImpliedUpgrader.ImpliedGenericProcess("MPE_T3Wsmith_", MassProductionExpansion.Tier3Multiplier,
+                     MPEDefOf.MPE_HiTechWeaponSmith,
+                     MPEDefOf.MPE_SmartWeaponSmith, hotReload)) {
+            DefGenerator.AddImpliedDef(item, hotReload);
         }
 
         if (ModsConfig.OdysseyActive) {
