@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
 	<v1.7>
 		<li>/</li>
@@ -5,8 +6,9 @@
 		<li IfModNotActive="OskarPotocki.VFE.Ultratech">1.7/Mods/NoUltratech</li>
 		<li IfModActive="OskarPotocki.VFE.Ultratech">1.7/Mods/Ultratech</li>
 		<li IfModActive="Ludeon.Rimworld.Odyssey">1.7/Mods/Odyssey</li>
-		<li IfModActive="OskarPotocki.VFE.Medieval2">1.7/Mods/VEMedieval</li>
 		<li IfModActive="VanillaExpanded.VCookE">1.7/Mods/VECooking</li>
+		<li IfModActiveAll="VanillaExpanded.VCookE,OskarPotocki.VFE.Ultratech">1.7/Mods/VECookingUltratech</li>
+		<li IfModActive="VanillaExpanded.VCookE"  IfModNotActive="OskarPotocki.VFE.Ultratech">1.7/Mods/VECookingNoUltratech</li>
 		<li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VPlantsE">1.7/Mods/VECookingVEPlants</li>
 		<li IfModActiveAll="VanillaExpanded.VCookE,Ludeon.RimWorld.Odyssey">1.7/Mods/VECookingOdyssey</li>
 		<li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VCEF" IfModNotActive="Ludeon.RimWorld.Odyssey">1.7/Mods/VECookingNoOdyssey</li>

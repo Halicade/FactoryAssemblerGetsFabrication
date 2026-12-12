@@ -193,13 +193,6 @@
             </li>
             <li Class="PipeSystem.CompProperties_AdvancedResourceProcessor">
                 <notWorkingKey>VFEFactory_FactoryNotWorking</notWorkingKey>
-                <!--
-				<canOverclock>true</canOverclock>
-				<overclockGizmo>UI/Gizmo/Factory_Overclock</overclockGizmo>
-				<overclockLabel>VFEFactory_Overclock</overclockLabel>
-				<overclockWindowLabel>VFEFactory_OverclockWindowLabel</overclockWindowLabel>
-				<overclockDesc>VFEFactory_OverclockDesc</overclockDesc>
-				-->
                 <alwaysShowProgressBar>true</alwaysShowProgressBar>
                 <processes>
                 </processes>
